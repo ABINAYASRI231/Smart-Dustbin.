@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Dustbin with RFID Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Smart Dustbin – RFID Based Dry & Wet Waste Separation</h1>
+
+  <div class="bin">
+    <div class="lid dry-lid">Dry Lid</div>
+    <div class="lid wet-lid">Wet Lid</div>
+    <div class="bin-body">
+      <div class="dry-section">Dry</div>
+      <div class="scanner">RFID Scanner</div>
+      <div class="wet-section">Wet</div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <button onclick="scanRFID('dry')">Scan RFID – Dry Waste</button>
+    <button onclick="scanRFID('wet')">Scan RFID – Wet Waste</button>
+  </div>
+
+  <div id="log"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
